@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+                    /*INDEX.HTML STYLES*/
+.navbar{
+  width: 100%;
+  height: 80px;
+  background-color: #121212;
+  color: orange;
+  justify-content: space-between;
+  display: flex;
+  padding: 1px 30px;
+}
+
+.icon {
+      width: 200px;
+      float: left;
+      height: 70px;
+}
+
+.logo{
+  text-align: left;
+  padding-top: 20px;
+  padding-left: 10px;
+  font-size: 35px;
+  display: inline-block;
+  
+}
+
+.len :hover{
+color: white;
+}
+
+.ul {
+  float: left;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ul li {
+list-style: none;
+margin-left: 70px;
+margin-top: 38px;
+font-size: 14px;
+}
+
+ul li a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.ul li a:hover{
+  color: orange;
+}
+
+.active{
+  color: orange;
+}
+
+.main-content{
+  background-color: orange;
+ height: 510px;
+}
+
+.main-info {
+  justify-content: center;
+  text-align: center;
+  padding-top: 75px;
+  font-size: 40px;
+  
+}
+
+.underline{
+width: 670px;
+height: 3px;
+background-color: #121212;
+margin: 10px auto;
+}
+
+
+.subtitle{
+  text-align: center;
+  font-size: 18px;
+}
+
+.view-btn{
+  padding-top: 80px;
+  text-align: center;
+}
+
+.ab{
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  background-color: transparent;
+  font-weight: bold;
+  border-radius: 12px;
+  border: 2px solid;
+  margin-right: 10px;
+}
+
+.ab:hover{
+  color: black;
+  border-color: black;
+}
+
+.sv{
+  color: black;
+  text-decoration: none;
+  margin-right: 10px;
+  padding: 12px 20px;
+  background-color: white ;
+  font-weight: bold;
+  border-radius: 12px;
+}
+
+.sv:hover{
+  color: white;
+  background-color: black;
+}
+
+.con {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  background-color: black;
+  font-weight: bold;
+  border-radius: 12px;
+  border: 2px solid;
+}
+
+.con:hover{
+  color: black;
+  background-color: white;
+  border-color: black;
+}
+
+.contact{
+  justify-content: center;
+  text-align: center;
+  padding-top: 100px;
+  font-size: 20px;
+ font-family: Arial;
+ 
+}
+ 
+
+.footer{
+   width: 100%;
+  height: 45px;
+  background-color: rgb(65, 63, 63);
+  color: white;
+  display: flex;
+   justify-content: center;
+  text-align: center;
+  padding: 10px 20px;
+}
+ 
+                    /* ABOUT PAGE STYLES */
+.about-content{
+  background-color: orange ;
+  padding-bottom: 30px;
+  height: 510px;
+}
+
+.img{
+  width: 230px;
+  height: auto;
+  padding-left: 30px;
+  
+}
+
+.about-underline{
+width: 250px;
+height: 3px; 
+background-color: #121212;
+margin: 5px ;
+margin-bottom: 30px;
+
+}
+
+.about-info{
+  max-width: 600px; 
+  padding-top: 5px;
+  padding-left: 5px;
+}
+
+.about-text{
+  line-height: 1.6;
+}
+                      /* SERVICES PAGE STYLES */
+
+.services{
+  margin-left: 70px;
+  font-size: 20px;
+  
+}
+
+.about-mainservice{
+  padding-left: 20px;
+  font-size: 25px; 
+  padding-top: 50px;
+}
+
+.about-underlineservice{
+  margin-left: 7px; 
+  width: 600px; 
+  height:  2px; 
+  margin-bottom: 30px;
+}
+                          /* CONTACT PAGE STYLES */
+  .contact-page{
+    display: flex;
+    
+  }
+
+  .contact-info{
+    padding-left: 150px;
+  }
+
+  .contact-page .contact-info p{
+    padding-bottom: 10px;
+    font-size: 20px;
+    margin-left: 50px;
+
+  }
+
+  .contact-page .contact-form input{
+    display: block;
+    padding: 5px 20px;
+  }
+ 
+  .contact-form{
+    padding-left: 300px;
+    
+  }
+
+  .send-message{
+    margin-left: 87px;
+    font-weight: bold;
+    color: white;
+    margin-top: 15px;
+    background-color: black;
+    padding: 7px 7px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .send-message:hover{
+    color: black;
+    background-color: white;
+  }
+  
+  
